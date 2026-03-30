@@ -128,6 +128,4 @@ DATABASE_URL=sqlite+aiosqlite:///./blog.db
 - `GET /api/monitoring/cache` - 缓存统计信息
 - `GET /api/monitoring/system/health` - 系统健康状态
 
-## 许可证
 
-MIT License
